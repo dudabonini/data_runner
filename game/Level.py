@@ -1,3 +1,5 @@
+import sys
+
 import pygame
 
 from game.EntityFactory import EntityFactory
@@ -54,7 +56,7 @@ class Level:
             for event in pygame.event.get():
                 if event.type == pygame.QUIT:
                     pygame.quit()
-                    quit()
+                    sys.exit()
 
     def check_collisions(self):
         #confere colisoes entre drone e lasers e entre drone e cristal. Se houver colisão com laser, o jogador perde uma vida e o laser é resetado. Se houver colisão com cristal, o jogador ganha um pacote de dados
@@ -89,7 +91,7 @@ class Level:
             for event in pygame.event.get():
                 if event.type == pygame.QUIT:
                     pygame.quit()
-                    quit()
+                    sys.exit()
                 if event.type == pygame.KEYDOWN and event.key == pygame.K_RETURN:
                     return
 

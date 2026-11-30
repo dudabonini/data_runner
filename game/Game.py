@@ -1,3 +1,5 @@
+import sys
+
 import pygame
 from game.Level import Level
 from game.Menu import Menu
@@ -21,7 +23,7 @@ class Game:
                     level2.run()
             elif menu_return == MENU_OPTION[1]:
                 pygame.quit()
-                quit()   #end game
+                sys.exit()   #end game
             else:
                 print("Invalid option")
            

@@ -1,4 +1,5 @@
 import pygame
+import sys
 from game.const import COLOR_GREEN, COLOR_WHITE,COLOR_PINK, WIN_WIDTH, MENU_OPTION
 
 
@@ -34,7 +35,7 @@ class Menu:
             for event in pygame.event.get():
                 if event.type == pygame.QUIT:
                     pygame.quit() #Close Window
-                    quit() #end
+                    sys.exit() #end
                 if event.type == pygame.KEYDOWN:
                     if event.key == pygame.K_DOWN:
                         if menu_option < len(MENU_OPTION) - 1:
