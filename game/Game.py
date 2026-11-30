@@ -13,14 +13,17 @@ class Game:
             menu = Menu(self.window)
             menu_return = menu.run()
 
-            if menu_return == MENU_OPTION[0]: #play level 1
-                level1 = Level(self.window, "Level 1", menu_return)
-                level1.run()
+            if menu_return == MENU_OPTION[0]:
+                level1 = Level(self.window, 'fase1', menu_return)
+                venceu = level1.run()
+                if venceu:
+                    level2 = Level(self.window, 'fase2', menu_return)
+                    level2.run()
             elif menu_return == MENU_OPTION[1]:
                 pygame.quit()
                 quit()   #end game
             else:
-                pass
+                print("Invalid option")
            
 
        
